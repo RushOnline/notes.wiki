@@ -35,3 +35,7 @@ avrdude done.  Thank you.
 | TX       | RX     |
 | 5V       | VCC    |
 | DTR      | GRN    |
+
+### Eclipse and Arduino
+
+http://habrahabr.ru/post/111908/
