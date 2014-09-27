@@ -26,7 +26,7 @@ avrdude: Expected signature for ATmega16 is 1E 94 03
 avrdude done.  Thank you.
 ```
 
-### Connect to CP2104 USB to UART Bridge Controller
+### Pro Mini to myAVR(CP2104) wiring
 
 | Pro Mini | CP2104 |
 |----------|--------|
