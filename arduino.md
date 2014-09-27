@@ -10,6 +10,22 @@ sudo install -m 0755 scripts/* /usr/local/bin
 
 NOTE: check /usr/local/bin is in you PATH.
 
+Now we can connect myAVR with Pro Mini to PC and check connectivity:
+
+```bash
+avrdude -carduino -b57600 -pm16
+
+avrdude: AVR device initialized and ready to accept instructions
+
+Reading | ################################################## | 100% 0.00s
+
+avrdude: Device signature = 0x1e950f
+avrdude: Expected signature for ATmega16 is 1E 94 03
+         Double check chip, or use -F to override this check.
+
+avrdude done.  Thank you.
+```
+
 ### Connect to CP2104 USB to UART Bridge Controller
 
 | Pro Mini | CP2104 |
