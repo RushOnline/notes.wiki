@@ -2,3 +2,16 @@
 
 * [Arduino](arduino)
 * [Arduino Shields](arduino-shields)
+
+Installing [Simulavr](http://www.nongnu.org/simulavr/download.html):
+
+```bash
+sudo apt-get install libiberty-dev binutils-dev
+./configure --with-libiberty=/usr/lib/x86_64-linux-gnu
+# vim systemclock.cpp
+# 70gg
+# change resize to this->resize
+make
+```
+
+Done!
