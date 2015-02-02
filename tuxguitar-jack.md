@@ -46,6 +46,8 @@ Change `Package: tuxguitar-jack Depends` entry to:
 Add libjack-jackd2-dev | libjack-dev to Build-Depends.
 
     dch -i
+      * Backport to 14.04
+      * Use libjack0 or libjack-jackd2-0 as tuxguitar-jack dependencies
     fakeroot make -f debian/rules binary
 
 Ready!
