@@ -9,10 +9,13 @@
     # Description: https://help.ubuntu.com/community/UbuntuUpdates
     
     deb http://ppa.natm.ru/ubuntu `lsb_release -sc`          main restricted universe multiverse
+    deb-src http://ppa.natm.ru/ubuntu `lsb_release -sc`          main restricted universe multiverse
     deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-security main restricted universe multiverse
+    deb-src http://ppa.natm.ru/ubuntu `lsb_release -sc`-security main restricted universe multiverse
     
     # recommended updates
     deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-updates   main restricted universe multiverse
+    deb-src http://ppa.natm.ru/ubuntu `lsb_release -sc`-updates   main restricted universe multiverse
     
     # may be dangerous updates (after testing moved to updates/security)
     # deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-proposed  main restricted universe multiverse
@@ -21,4 +24,7 @@
     # deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-backports main restricted universe multiverse
     EOF
     
+    useradd -m -s `which bash` rush
+
     apt-get update
+    apt-get build-dep tuxguitar
