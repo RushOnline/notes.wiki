@@ -28,3 +28,5 @@
 
     apt-get update
     apt-get build-dep tuxguitar
+    apt-get install devscripts vim-nox mc
+    
