@@ -4,6 +4,7 @@
     debootstrap --include=aptitude,tasksel,dselect,nano,wget trusty $TARGET http://ppa.natm.ru/ubuntu
     for MP in dev proc sys; do mount -o bind /$MP $TARGET/$MP; done
     env debian_chroot=builder chroot $TARGET
+    export RUNLEVEL=1
 
     cat > /etc/apt/sources.list <<EOF
     # Description: https://help.ubuntu.com/community/UbuntuUpdates
