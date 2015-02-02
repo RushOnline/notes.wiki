@@ -2,6 +2,7 @@
 
 * [Arduino](arduino)
 * [Arduino Shields](arduino-shields)
+* [Tuxguitar jack1](tuxguitar-jack)
 
 Installing [Simulavr](http://www.nongnu.org/simulavr/download.html):
 
