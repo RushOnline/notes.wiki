@@ -30,3 +30,17 @@
     apt-get build-dep tuxguitar
     apt-get install devscripts vim-nox mc
     
+    su - rush
+
+Search fresh [tuxguitar source](http://packages.ubuntu.com/tuxguitar), download it with `dget -xu`
+
+    dget -xu http://archive.ubuntu.com/ubuntu/pool/universe/t/tuxguitar/tuxguitar_1.2-20.dsc
+    cd tuxguitar-1.2
+    vi debian/control
+
+Change lalala
+
+    dch -i
+    fakeroot make -f debian/rules binary
+
+Ready!
