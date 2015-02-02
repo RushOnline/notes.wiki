@@ -20,3 +20,5 @@
     # enable only if you need it really
     # deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-backports main restricted universe multiverse
     EOF
+    
+    apt-get update
