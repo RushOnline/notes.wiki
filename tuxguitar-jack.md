@@ -1,26 +1,22 @@
 # Tuxguitar @ Jack1
 
-`
-TARGET="/mnt/opt/builder"
-debootstrap --include=aptitude,tasksel,dselect,nano,wget trusty $TARGET http://ppa.natm.ru/ubuntu
-for MP in dev proc sys; do mount -o bind /$MP $TARGET/$MP; done
-env debian_chroot=builder chroot $TARGET
+    TARGET="/mnt/opt/builder"
+    debootstrap --include=aptitude,tasksel,dselect,nano,wget trusty $TARGET http://ppa.natm.ru/ubuntu
+    for MP in dev proc sys; do mount -o bind /$MP $TARGET/$MP; done
+    env debian_chroot=builder chroot $TARGET
 
-cat > /etc/apt/sources.list <<EOF
-# Description: https://help.ubuntu.com/community/UbuntuUpdates
-
-deb http://ppa.natm.ru/ubuntu `lsb_release -sc`          main restricted universe multiverse
-deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-security main restricted universe multiverse
-
-# recommended updates
-deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-updates   main restricted universe multiverse
-
-# may be dangerous updates (after testing moved to updates/security)
-# deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-proposed  main restricted universe multiverse
-
-# enable only if you need it really
-# deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-backports main restricted universe multiverse
-EOF
-
-
-`
+    cat > /etc/apt/sources.list <<EOF
+    # Description: https://help.ubuntu.com/community/UbuntuUpdates
+    
+    deb http://ppa.natm.ru/ubuntu `lsb_release -sc`          main restricted universe multiverse
+    deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-security main restricted universe multiverse
+    
+    # recommended updates
+    deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-updates   main restricted universe multiverse
+    
+    # may be dangerous updates (after testing moved to updates/security)
+    # deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-proposed  main restricted universe multiverse
+    
+    # enable only if you need it really
+    # deb http://ppa.natm.ru/ubuntu `lsb_release -sc`-backports main restricted universe multiverse
+    EOF
