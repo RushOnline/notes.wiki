@@ -39,7 +39,11 @@ Search fresh [tuxguitar source](http://packages.ubuntu.com/tuxguitar), download 
     cd tuxguitar-1.2
     vi debian/control
 
-Change lalala
+Change `Package: tuxguitar-jack Depends` entry to:
+
+    Depends: ${misc:Depends}, tuxguitar (= ${source:Version}), libjack0 | libjack-jackd2-0
+
+Add libjack-jackd2-dev | libjack-dev to Build-Depends.
 
     dch -i
     fakeroot make -f debian/rules binary
