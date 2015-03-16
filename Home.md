@@ -1,5 +1,6 @@
 # My notes
 
+* [FTDI](ftdi)
 * [Jack-Audio](jack)
 * [Arduino](arduino)
 * [Arduino Shields](arduino-shields)
