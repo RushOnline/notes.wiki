@@ -1,3 +1,5 @@
+# OpenSSL
+
 We are in ~/workspace/openssl-1.0.2d
 
 ```bash
@@ -16,4 +18,10 @@ Required DLLs can be found at:
 ```bash
 /usr/i686-w64-mingw32/lib
 /usr/lib/gcc/i686-w64-mingw32/4.8
+```
+
+# autotools
+
+```bash
+./configure --host=i686-w64-mingw32 --prefix=/usr/i686-w64-mingw32
 ```
