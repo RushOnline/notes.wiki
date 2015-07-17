@@ -1,10 +1,17 @@
+We are in ~/workspace/openssl-1.0.2d
+
 ```bash
-rush@swiborg:~/workspace/openssl-1.0.2d$ ./Configure -v --prefix=/usr/i686-w64-mingw32 no-idea no-mdc2 no-rc5 shared mingw --cross-compile-prefix=i686-w64-mingw32-
+./Configure -v \
+  --prefix=/usr/i686-w64-mingw32 \
+  no-idea no-mdc2 no-rc5 \
+  shared \
+  mingw \
+  --cross-compile-prefix=i686-w64-mingw32-
+
 make depend
 make
 ```
-
-Required DLL's can be found at:
+Required DLLs can be found at:
 
 ```bash
 /usr/i686-w64-mingw32/lib
