@@ -3,3 +3,10 @@ rush@swiborg:~/workspace/openssl-1.0.2d$ ./Configure -v --prefix=/usr/i686-w64-m
 make depend
 make
 ```
+
+Required DLL's can be found at:
+
+```bash
+/usr/i686-w64-mingw32/lib
+/usr/lib/gcc/i686-w64-mingw32/4.8
+```
