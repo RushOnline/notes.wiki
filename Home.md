@@ -6,6 +6,7 @@
 * [Arduino Shields](arduino-shields)
 * [Tuxguitar jack1](tuxguitar-jack)
 * [ISO/IEC 7816-4](iso-iec-7816-4)
+* [Cross compiling OpenSSL for Windows with Ubuntu](openssl-for-windows)
 
 Installing [Simulavr](http://www.nongnu.org/simulavr/download.html):
 
