@@ -10,6 +10,8 @@ We are in ~/workspace/openssl-1.0.2d
   mingw \
   --cross-compile-prefix=i686-w64-mingw32-
 
+sed -i 's/O3/O0 -g3 -ggdb -gdwarf-4 -fno-inline/g' Makefile
+
 make depend
 make
 ```
