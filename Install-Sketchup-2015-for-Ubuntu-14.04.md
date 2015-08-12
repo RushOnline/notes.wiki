@@ -5,6 +5,9 @@ env WINEARCH=win32 WINEPREFIX=$HOME/.wines/sketchup winecfg
 
 wine Download/SketchUpMake-en.exe 
 
-wine C:/Program\ Files/SketchUp/SketchUp\ 2015/SketchUp.exe /DisableRubyAPI
+wine C:/Program\ Files/SketchUp/SketchUp\ 2015/SketchUp.exe \
+  /DisableRubyAPI
+
+# Use Ctrl+O shortcut to open file (menu will crash the program)
 
 ~~~
