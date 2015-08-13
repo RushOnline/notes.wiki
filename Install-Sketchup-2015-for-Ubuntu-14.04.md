@@ -1,4 +1,6 @@
 ~~~
+mkdir -p $HOME/.wines
+
 env WINEARCH=win32 WINEPREFIX=$HOME/.wines/sketchup winecfg 
 
 # *** Select "Windows 7" Windows version***
