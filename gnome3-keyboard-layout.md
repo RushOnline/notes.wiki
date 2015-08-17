@@ -1,5 +1,5 @@
-~~~
-/usr/share/gnome-shell/js/ui/status/keyboard.js:
+~~~javascript
+/usr/share/gnome-shell/js/ui/status/keyboard.js:433
 
-InputSourcePopup._keyPressHandler(keysym, backwards, action)
-InputSourcePopup._select(xxx)
+InputSourceIndicator._modifiersSwitcher()
+~~~
