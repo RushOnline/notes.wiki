@@ -1,4 +1,9 @@
+~~~bash
+gsettings set org.gnome.settings-daemon.plugins.keyboard active false
+~~~
+
 ~~~javascript
+
 /usr/share/gnome-shell/js/ui/status/keyboard.js:433 function InputSourceIndicator._modifiersSwitcher()
 
 + window.log("here I'm");
