@@ -9,6 +9,6 @@ tail -f ~/.cache/upstart/gnome-session-GNOME.log
 
 Press Alt_R (or what you've assigned to switch modifier key)
 
-Gjs-Message: JS LOG: zalupa
+Gjs-Message: JS LOG: here I'm
 
 ~~~
