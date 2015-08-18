@@ -9,4 +9,6 @@ nvm install 0.12.7
 ~~~bash
 sails new --template jade # Create new sails.js app using jade template engine
 npm install jade --save # Package will appear in your dependencies.
+# npm install coffee-script --save
+sails lift
 ~~~
