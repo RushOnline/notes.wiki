@@ -1,6 +1,6 @@
 WS URI http://192.168.10.157:3200/SAORegistratorServer
 
-~~~
+~~~xml
 <!-- Request -->
 <soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
