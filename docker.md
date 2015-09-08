@@ -32,7 +32,7 @@ docker run --rm -i -t $REPOSITORY:$TAG $CMD
 docker run -d -p 5000:5000 --restart=always --name registry registry:2
 
 docker tag centos:6 localhost:5000/centos:6
-docker push localhost:5000/centos
+docker push localhost:5000/centos:6
 
 docker pull localhost:5000/centos:6
 ~~~
