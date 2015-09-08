@@ -26,6 +26,12 @@ TAG="6"
 docker run --rm -i -t $REPOSITORY:$TAG $CMD
 ~~~
 
+## Повтор запуска команды в контейнере
+
+~~~bash
+docker start -ai <TAB>
+~~~
+
 ## Локальный реестр
 
 ~~~bash
