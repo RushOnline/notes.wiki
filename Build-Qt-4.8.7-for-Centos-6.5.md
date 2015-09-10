@@ -7,7 +7,7 @@ curl https://gist.githubusercontent.com/RushOnline/c6df6937fd5331d7f584/raw/bc30
 yum install -y --nogpgcheck  http://mirror.yandex.ru/fedora/russianfedora/russianfedora/free/el/releases/6/Everything/i386/os/puias-release-6-2.R.noarch.rpm
 yum install -y qt48-devel
 
-yum install -y devtoolset-2-gcc devtoolset-2-gcc-c++ zlib-devel libusb1-devel gstreamer-plugins-base-devel mysql-devel
+yum install -y devtoolset-2-binutils devtoolset-2-gcc devtoolset-2-gcc-c++ zlib-devel libusb1-devel gstreamer-plugins-base-devel mysql-devel
 
 ./configure -prefix /opt/qt48 -release -opensource -shared -nomake tests -nomake demos  -fontconfig -plugin-sql-mysql -phonon -phonon-backend -confirm-license
 ~~~
