@@ -1,4 +1,8 @@
 ~~~bash
+
+# NB: libstdc++.so.6 v16
+# NB: checkinstall
+
 # Add Devtoolset-2 repo
 curl http://linuxsoft.cern.ch/cern/devtoolset/slc6-devtoolset.repo > /etc/yum.repos.d/slc6-devtoolset.repo
 curl https://gist.githubusercontent.com/RushOnline/c6df6937fd5331d7f584/raw/bc305130791bbb61d8b1dfcb0e7fbaa04a5fa43f/RPM-GPG-KEY-cern > /etc/pki/rpm-gpg/RPM-GPG-KEY-cern
