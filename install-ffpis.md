@@ -3,5 +3,5 @@ cvs -d:pserver:anonymous@ffpis.cvs.sourceforge.net:/cvsroot/ffpis login
 cvs -z3 -d:pserver:anonymous@ffpis.cvs.sourceforge.net:/cvsroot/ffpis co -P ffpis_an2k ffpis_img ffpis_math ffpis_util jpegb rboot utah_raster
 
 sudo apt-get install libjpeg62-dev
-
+./configure JPEGB_CFLAGS="-I." JPEGB_LIBS="-ljpeg"
 ~~~
