@@ -5,6 +5,6 @@ cvs -z3 -d:pserver:anonymous@ffpis.cvs.sourceforge.net:/cvsroot/ffpis co -P ffpi
 sudo apt-get install libjpeg62-dev
 
 cd ffpis_img
-ln -s ../jpegb/src/jinclude.h src/jinclude.h
+ln -snf ../../jpegb/src/jinclude.h src/jinclude.h
 ./configure JPEGB_CFLAGS="-I." JPEGB_LIBS="-ljpeg"
 ~~~
