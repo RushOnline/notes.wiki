@@ -4,6 +4,10 @@ cvs -z3 -d:pserver:anonymous@ffpis.cvs.sourceforge.net:/cvsroot/ffpis co -P ffpi
 
 sudo apt-get install libjpeg62-dev
 
+cd ffpis_util
+./configure CFLAGS="-DDEBUG -g3 -ggdb -gdwarf-4 -O0 -fno-inline" && sudo checkinstall --pkgname ffpis-util --pkgversion 0.0.2 --pkgrelease 1 
+cd ..
+
 cd ffpis_img
 ln -snf ../../jpegb/src/jinclude.h src/jinclude.h
 # DEBUG FLAGS: CFLAGS="-DDEBUG -g3 -ggdb -gdwarf-4 -O0 -fno-inline"
