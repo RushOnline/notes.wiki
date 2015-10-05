@@ -7,5 +7,7 @@ sudo apt-get install libjpeg62-dev
 cd ffpis_img
 ln -snf ../../jpegb/src/jinclude.h src/jinclude.h
 # DEBUG FLAGS: CFLAGS="-DDEBUG -g3 -ggdb -gdwarf-4 -O0 -fno-inline"
-./configure JPEGB_CFLAGS="-I." JPEGB_LIBS="-ljpeg"
+./configure --prefix=/usr JPEGB_CFLAGS="-I." JPEGB_LIBS="-ljpeg"
+make
+sudo checkinstall
 ~~~
