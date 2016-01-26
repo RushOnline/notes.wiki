@@ -8,9 +8,10 @@
 
 https://learn.adafruit.com/system/assets/assets/000/009/769/original/mshieldv1-schem.png
 
-| M | PWM | Pin | HC595 |
+| M | PWM | 328 | HC595 |
 |---|-----|-----|-------|
 | 1 | 2A  | D11 | QC QD |
 | 2 | 2B  | D3  | QB QE |
 | 3 | 0B  | D5  | QA QG |
 | 4 | 0A  | D5  | QF QH |
+
