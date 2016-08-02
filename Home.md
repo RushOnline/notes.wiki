@@ -9,6 +9,7 @@
 * [Cross compiling OpenSSL for Windows with Ubuntu](openssl-for-windows)
 * [GNOME3 Keyboard Layout War](gnome3-keyboard-layout)
 * [Docker](docker)
+* [uEye](ueye)
 
 Installing [Simulavr](http://www.nongnu.org/simulavr/download.html):
 
