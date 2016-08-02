@@ -27,3 +27,7 @@ Required DLLs can be found at:
 ```bash
 ./configure --host=i686-w64-mingw32 --prefix=/usr/i686-w64-mingw32
 ```
+
+```
+./Configure threads shared zlib-dynamic linux-x86_64 && make depend && make
+```
