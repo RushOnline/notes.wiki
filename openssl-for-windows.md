@@ -29,5 +29,5 @@ Required DLLs can be found at:
 ```
 
 ```
-./Configure threads shared zlib-dynamic linux-x86_64 && make depend && make
+rush@cassiopea:~/workspace/openssl$ ./Configure -g3 -O0 --no-inline threads shared zlib-dynamic debug-linux-x86_64 && make depend && make
 ```
