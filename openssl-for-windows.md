@@ -18,11 +18,9 @@ make -f win32/Makefile.gcc INCLUDE_PATH=/include LIBRARY_PATH=/lib BINARY_PATH=/
 # openssl
 
 ```
-./Configure -v -I$WINROOT/include -L$WINROOT/lib no-idea no-mdc2 no-rc5 shared zlib-dynamic mingw --prefix=$WINROOT --cross-compile-prefix=i686-w64-mingw32-
+./Configure -v -I$WINROOT/include -L$WINROOT/lib -static-libgcc no-idea no-mdc2 no-rc5 shared zlib-dynamic mingw --prefix=$WINROOT --cross-compile-prefix=i686-w64-mingw32-
 # sed -i 's/O3/O0 -g3 -ggdb -gdwarf-4 -fno-inline/g' Makefile
-make depend
-make
-make install
+make depend all install
 ```
 
 Required DLLs can be found at:
