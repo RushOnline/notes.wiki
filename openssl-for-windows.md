@@ -50,5 +50,7 @@ ln -s /srv/gis/lib lib
 ./configure --host=i686-w64-mingw32 --prefix=/usr/i686-w64-mingw32 --with-ssl=$WINROOT
 cd src
 make mingw
-cp /usr/lib/gcc/i686-w64-mingw32/4.8/libssp-0.dll $WINROOT/bin
+install -m 0644 /usr/lib/gcc/i686-w64-mingw32/4.8/libssp-0.dll $WINROOT/bin
+install -m 0644 ../bin/mingw/stunnel.exe $WINROOT/bin
+install -m 0644 ../bin/mingw/sstunnel.exe $WINROOT/bin
 ```
