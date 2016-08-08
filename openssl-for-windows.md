@@ -2,7 +2,8 @@
 
 ```bash
 export WINROOT=/srv/win32
-mkdir -p $WINROOT
+sudo mkdir -p $WINROOT
+sudo chown rush:rush $WINROOT
 ```
 
 # zlib
@@ -36,4 +37,16 @@ Required DLLs can be found at:
 
 ```bash
 ./configure --host=i686-w64-mingw32 --prefix=/usr/i686-w64-mingw32
+```
+
+# stunnel
+
+```
+sudo mkdir -p /opt/openssl-mingw
+sudo chown rush:rush /opt/openssl-mingw
+cd /opt/openssl-mingw
+ln -s /srv/gis/include include
+ln -s /srv/gis/lib lib
+./configure --host=i686-w64-mingw32 --prefix=/usr/i686-w64-mingw32 --with-ssl=$WINROOT
+
 ```
