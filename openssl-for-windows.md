@@ -31,3 +31,13 @@ Required DLLs can be found at:
 ```
 rush@cassiopea:~/workspace/openssl$ ./Configure -g3 -O0 --no-inline threads shared zlib-dynamic debug-linux-x86_64 && make depend && make
 ```
+
+# zlib
+
+```
+# win32/Makefile.gcc
+-PREFIX =
++PREFIX = i686-w64-mingw32-
+
+make -f win32/Makefile.gcc install
+```
