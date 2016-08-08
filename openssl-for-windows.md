@@ -21,6 +21,8 @@ make -f win32/Makefile.gcc INCLUDE_PATH=/include LIBRARY_PATH=/lib BINARY_PATH=/
 ./Configure -v -I$WINROOT/include -L$WINROOT/lib -static-libgcc no-idea no-mdc2 no-rc5 shared zlib-dynamic mingw --prefix=$WINROOT --cross-compile-prefix=i686-w64-mingw32-
 # sed -i 's/O3/O0 -g3 -ggdb -gdwarf-4 -fno-inline/g' Makefile
 make depend all install
+
+install -m 0664 ms/applink.c $WINROOT/include/openssl/
 ```
 
 Required DLLs can be found at:
