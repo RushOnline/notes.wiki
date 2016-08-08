@@ -39,5 +39,6 @@ rush@cassiopea:~/workspace/openssl$ ./Configure -g3 -O0 --no-inline threads shar
 -PREFIX =
 +PREFIX = i686-w64-mingw32-
 
-make -f win32/Makefile.gcc install
+mkdir -p /tmp/zlib
+make -f win32/Makefile.gcc INCLUDE_PATH=/include LIBRARY_PATH=/lib BINARY_PATH=/bin SHARED_MODE=1 DESTDIR=/tmp/zlib install
 ```
