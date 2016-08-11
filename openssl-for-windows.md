@@ -53,4 +53,6 @@ make mingw
 install -m 0644 /usr/lib/gcc/i686-w64-mingw32/4.8/libssp-0.dll $WINROOT/bin
 install -m 0644 ../bin/mingw/stunnel.exe $WINROOT/bin
 install -m 0644 ../bin/mingw/sstunnel.exe $WINROOT/bin
+
+Ищет движок ГОСТа в e:\workspace\stunnel-5.35\bin\mingw\engines\gost.dll !!!
 ```
