@@ -10,6 +10,7 @@
 * [GNOME3 Keyboard Layout War](gnome3-keyboard-layout)
 * [Docker](docker)
 * [uEye](ueye)
+* [Build own Ubuntu repo](repo)
 
 Installing [Simulavr](http://www.nongnu.org/simulavr/download.html):
 
