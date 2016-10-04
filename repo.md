@@ -13,6 +13,10 @@ echo "deb https://apt.dockerproject.org/repo ubuntu-xenial main" \
 sudo apt update
 sudo apt install docker-engine
 
+# Install docker-compose
+sudo wget -O/usr/local/bin/docker-compose https://github.com/docker/compose/releases/download/1.8.0/docker-compose-`uname -s`-`uname -m`
+
+
 sudo gpasswd -a $USER docker 
 
 # logout (close session) and login again, or use:
