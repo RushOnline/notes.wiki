@@ -15,6 +15,7 @@ sudo apt install docker-engine
 
 sudo gpasswd -a $USER docker 
 
-# logout (close session) and login again
+# logout (close session) and login again, or use:
+newgrp - docker
 
 ~~~
