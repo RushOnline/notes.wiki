@@ -18,4 +18,7 @@ sudo gpasswd -a $USER docker
 # logout (close session) and login again, or use:
 newgrp - docker
 
+# check connection
+docker version 
+
 ~~~
