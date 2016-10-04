@@ -16,7 +16,7 @@ sudo apt install docker-engine
 # Install docker-compose
 sudo wget -O/usr/local/bin/docker-compose \
   https://github.com/docker/compose/releases/download/1.8.0/docker-compose-`uname -s`-`uname -m`
-
+sudo chmod +x /usr/local/bin/docker-compose
 
 sudo gpasswd -a $USER docker 
 
