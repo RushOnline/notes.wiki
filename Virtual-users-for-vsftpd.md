@@ -13,4 +13,10 @@ EOF
 
 make -C /etc/vsftpd
 
+cat > /etc/pam.d/vsftpd-vu <<EOF
+auth       required    pam_userdb.so     db=/etc/vsftpd/passwd
+account    required    pam_userdb.so     db=/etc/vsftpd/passwd
+EOF
+
+
 ~~~
