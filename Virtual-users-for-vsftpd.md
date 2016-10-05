@@ -1,5 +1,5 @@
 ~~~bash
 
-apt install vsftpd db-util
+apt install vsftpd db-util make
 
 ~~~
