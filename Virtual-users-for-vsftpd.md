@@ -32,16 +32,15 @@ pam_service_name=vsftpd-vu
 EOF
 
 # Create user
-echo "login:password" >> /etc/vsftpd/passwd
+echo "LOGIN:PASSWORD" >> /etc/vsftpd/passwd
 
 # Jail user (if you want)
-cat > /etc/vsftpd/users/login <<EOF
-local_root=/srv/ftp/users/common
+cat > /etc/vsftpd/users/LOGIN <<EOF
+local_root=/srv/ftp/users/LOGIN
 allow_writeable_chroot=YES
 EOF
 
 make -C /etc/vsftpd
-
 
 systemctl restart vsftpd
 systemctl status vsftpd
