@@ -32,7 +32,7 @@ pam_service_name=vsftpd-vu
 EOF
 
 # Create user
-echo "login:password" > /etc/vsftpd/passwd
+echo "login:password" >> /etc/vsftpd/passwd
 
 # Jail user (if you want)
 cat > /etc/vsftpd/users/login <<EOF
