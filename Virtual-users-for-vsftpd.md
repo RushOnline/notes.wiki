@@ -1,17 +1,13 @@
 ~~~bash
 
-apt install vsftpd db-util make libpam-pwdfile
+apt install vsftpd db-util make
 
 mkdir -p /etc/vsftpd/users
-
-echo "login:password" > /etc/vsftpd/passwd
 
 cat > /etc/vsftpd/Makefile <<EOF
 passwd.db: passwd
         awk -F: '{print $1; print $2}' $< | db_load -T -t hash $@
 EOF
-
-make -C /etc/vsftpd
 
 cat > /etc/pam.d/vsftpd-vu <<EOF
 auth       required    pam_userdb.so     db=/etc/vsftpd/passwd
@@ -19,7 +15,6 @@ account    required    pam_userdb.so     db=/etc/vsftpd/passwd
 EOF
 
 cat > /etc/vsftpd.conf << EOF
-pam_service_name=vsftpd-vu
 anonymous_enable=NO
 local_enable=YES
 write_enable=NO
@@ -30,12 +25,23 @@ chroot_local_user=YES
 guest_enable=YES
 guest_username=ftp
 listen=YES
-# listen_port=10021
 pasv_min_port=30000
 pasv_max_port=30999
 user_config_dir=/etc/vsftpd/users
-log_ftp_protocol=YES
+pam_service_name=vsftpd-vu
 EOF
+
+# Create user
+echo "login:password" > /etc/vsftpd/passwd
+
+# Jail user (if you want)
+cat > /etc/vsftpd/users/login <<EOF
+local_root=/srv/ftp/users/common
+allow_writeable_chroot=YES
+EOF
+
+make -C /etc/vsftpd
+
 
 systemctl restart vsftpd
 systemctl status vsftpd
