@@ -1,6 +1,6 @@
 ~~~bash
 
-apt install vsftpd db-util make
+apt install vsftpd db-util make libpam-pwdfile
 
 mkdir -p /etc/vsftpd
 
