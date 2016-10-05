@@ -1,3 +1,5 @@
+## Install vsftpd
+
 ~~~bash
 
 apt install vsftpd db-util make
@@ -31,6 +33,15 @@ user_config_dir=/etc/vsftpd/users
 pam_service_name=vsftpd-vu
 EOF
 
+systemctl restart vsftpd
+systemctl status vsftpd
+
+~~~
+
+## Manage users
+
+~~~bash
+
 # Create user
 echo "LOGIN:PASSWORD" >> /etc/vsftpd/passwd
 
@@ -41,8 +52,5 @@ allow_writeable_chroot=YES
 EOF
 
 make -C /etc/vsftpd
-
-systemctl restart vsftpd
-systemctl status vsftpd
 
 ~~~
