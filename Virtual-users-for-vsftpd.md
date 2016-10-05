@@ -2,7 +2,7 @@
 
 apt install vsftpd db-util make libpam-pwdfile
 
-mkdir -p /etc/vsftpd
+mkdir -p /etc/vsftpd/users
 
 echo "login:password" > /etc/vsftpd/passwd
 
@@ -18,5 +18,26 @@ auth       required    pam_userdb.so     db=/etc/vsftpd/passwd
 account    required    pam_userdb.so     db=/etc/vsftpd/passwd
 EOF
 
+cat > /etc/vsftpd.conf << EOF
+pam_service_name=vsftpd-vu
+anonymous_enable=NO
+local_enable=YES
+write_enable=NO
+anon_upload_enable=NO
+anon_mkdir_write_enable=NO
+anon_other_write_enable=NO
+chroot_local_user=YES
+guest_enable=YES
+guest_username=ftp
+listen=YES
+# listen_port=10021
+pasv_min_port=30000
+pasv_max_port=30999
+user_config_dir=/etc/vsftpd/users
+log_ftp_protocol=YES
+EOF
+
+systemctl restart vsftpd
+systemctl status vsftpd
 
 ~~~
