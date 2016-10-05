@@ -11,6 +11,7 @@
 * [Docker](docker)
 * [uEye](ueye)
 * [Build own Ubuntu repo](repo)
+* [vsftpd](vsftpd)
 
 Installing [Simulavr](http://www.nongnu.org/simulavr/download.html):
 
