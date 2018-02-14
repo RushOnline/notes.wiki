@@ -41,3 +41,26 @@ DECLARE_ASN1_FUNCTIONS(SecurityInfoList); // стандартные функци
 DECLARE_ASN1_PRINT_FUNCTION(SecurityInfoList) // функции печати
 ~~~
 
+В исходном файле мы должны предоставить информацию для кодека ASN.1 и реализовать объявленные ф-ции:
+
+~~~C
+// Любая C-структура кодируется в ASN.1 как последовательность:
+ASN1_SEQUENCE(SecurityInfo) = {
+        ASN1_SIMPLE(SecurityInfo, protocol, ASN1_OBJECT),
+        ASN1_SIMPLE(SecurityInfo, required, ASN1_TYPE),
+        ASN1_SIMPLE(SecurityInfo, optional, ASN1_TYPE),
+}ASN1_SEQUENCE_END(SecurityInfo);
+
+IMPLEMENT_ASN1_ALLOC_FUNCTIONS(SecurityInfo)
+IMPLEMENT_ASN1_PRINT_FUNCTION(SecurityInfo)
+
+// SecurityInfoList это SET OF, поэтому мы прибегнем к особой магии:
+ASN1_ITEM_TEMPLATE(SecurityInfoList) =
+        ASN1_EX_TEMPLATE_TYPE(ASN1_TFLG_SET_OF, V_ASN1_SET, SecurityInfos /* Display name */, SecurityInfo)
+ASN1_ITEM_TEMPLATE_END(SecurityInfoList);
+
+IMPLEMENT_ASN1_FUNCTIONS(SecurityInfoList)
+IMPLEMENT_ASN1_PRINT_FUNCTION(SecurityInfoList)
+~~~
+
+Но это ещё не всё.
