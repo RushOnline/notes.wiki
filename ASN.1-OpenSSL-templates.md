@@ -63,4 +63,18 @@ IMPLEMENT_ASN1_FUNCTIONS(SecurityInfoList)
 IMPLEMENT_ASN1_PRINT_FUNCTION(SecurityInfoList)
 ~~~
 
+Вот так авторы OpenSSL форсируют использование тега SET вместо SEQUENCE:
+
+~~~C
+*
+ * When verifying attributes we need to use the received order. So we use
+ * SEQUENCE OF and tag it to SET OF
+ */
+
+ASN1_ITEM_TEMPLATE(PKCS7_ATTR_VERIFY) =
+        ASN1_EX_TEMPLATE_TYPE(ASN1_TFLG_SEQUENCE_OF | ASN1_TFLG_IMPTAG | ASN1_TFLG_UNIVERSAL,
+                                V_ASN1_SET, PKCS7_ATTRIBUTES, X509_ATTRIBUTE)
+ASN1_ITEM_TEMPLATE_END(PKCS7_ATTR_VERIFY)
+~~~
+
 Но это ещё не всё.
