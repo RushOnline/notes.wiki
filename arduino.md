@@ -26,15 +26,18 @@ avrdude: Expected signature for ATmega16 is 1E 94 03
 avrdude done.  Thank you.
 ```
 
-### Pro Mini to myAVR(CP2104) wiring
+### Pro Mini to myAVR(CP2104) or ch340g wiring
 
-| Pro Mini | CP2104 |
-|----------|--------|
-| GND      | GND    |
-| RX       | TX     |
-| TX       | RX     |
-| 5V       | VCC    |
-| DTR      | GRN    |
+* Pro mini BLK Pin = GND 
+* Pro mini GRN Pin = DTR (not really DTR, it is RST through 0.1mF)
+
+| Pro Mini | CP2104 | CH340G |
+|----------|--------|--------|
+| GND      | GND    | GND    |
+| RXI      | TX     | TXD    |
+| TXO      | RX     | RXD    |
+| 5V       | VCC    |  -     |
+| DTR(GRN) | GRN    | Solder Pin #13 |
 
 ### Eclipse and Arduino
 
