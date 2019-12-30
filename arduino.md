@@ -30,6 +30,7 @@ avrdude done.  Thank you.
 
 * Pro mini BLK Pin = GND 
 * Pro mini GRN Pin = DTR (not really DTR, it is RST through 0.1mF)
+* Select ch340 voltage with jumper. Connect VCC with 5V or 3V. 
 
 | Pro Mini | CP2104 | CH340G |
 |----------|--------|--------|
