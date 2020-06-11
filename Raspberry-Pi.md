@@ -1,6 +1,6 @@
 ## TTL UART Wiring
 
-* Select ch340 voltage with jumper. Connect VCC with 5V or 3V. 
+* CP2101: fuse 3v3 with VCCIO (don't know is it required)
 
 | RPiZ     | CP2102 | CH340 |
 |----------|--------|-------|
