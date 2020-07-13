@@ -1,6 +1,6 @@
 * First check your module based on **CC2541**
 
-## Build cc-tools
+## Build cc-tools (Only if you has CC Debugger board)
 
 Download [cc-tool](https://sourceforge.net/projects/cctool/).
 
