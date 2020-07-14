@@ -1,4 +1,6 @@
 * First check your module based on **CC2541**
+* Solder DEBUG DATA, DEBUG CLOCK and VCC (ALERT: 3v3 !!!). If module powered with ZS-040 adapter power line, firmware download failed. But you can run cc-loader for Leonardo (set last arg to 1), press Ctrl+C, and run cc-loader for UNO (set last arg to 0).
+* After firmware download LED will not blinking, but module detected with bluetooth as HMSoft.
 
 ## Build CC-Loader (Only if you has Arduino board)
 
