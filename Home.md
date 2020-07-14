@@ -1,5 +1,6 @@
 # My notes
 
+* [Intel hex tp bin](ihex2bin)
 * [AT-09 -> HM-10](dlfwhm10)
 * [OpenSSL ASN.1 templates](asn1t)
 * [FTDI](ftdi)
