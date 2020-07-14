@@ -5,11 +5,14 @@
 
 ## Build CC-Loader (Only if you has Arduino board)
 
+**NB:** comment out `while(!Serial);` within `setup()` function.
+
 ```bash
 git clone https://github.com/RedBearLab/CCLoader.git
 cd CCLoader/SourceCode/Linux
 cc -occ-loader main.c 
 ```
+
 
 
 ## Build cc-tools (Only if you has CC Debugger board)
